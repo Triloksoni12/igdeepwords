@@ -1,0 +1,12 @@
+[2025-04-14 08:19:39] Session data at start: Array
+(
+    [employee_code] => EMP002
+    [username] => Anand
+    [email] => adeshpande@i-connectresources.com
+    [role_id] => 2
+)
+
+[2025-04-14 08:19:39] GET data: Array
+(
+)
+

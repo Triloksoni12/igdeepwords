@@ -1,0 +1,477 @@
+/* Global body settings */
+body {
+    background-color: #f2f4f7;
+    font-family: 'Roboto', sans-serif; /* Default font */
+}
+
+/* Header and Navigation Bar */
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #6c757d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+.dropdown-submenu {
+    position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+    top: 0;
+    left: 100%;
+    margin-top: -6px; /* Adjust as needed */
+    display: none; /* Hide by default */
+}
+
+/* Show submenu on hover */
+.dropdown-submenu:hover > .dropdown-menu {
+    display: block; /* Show on hover */
+}
+
+/* Headings */
+.header-bg {
+    background-color: #007bff; /* Bootstrap primary color */
+    color: white; /* Optional: white text for contrast */
+    padding: 10px; /* Optional: add some padding */
+    border-radius: 5px; /* Optional: rounded corners */
+}
+
+h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #343a40;
+}
+
+h3 {
+    font-weight: 500;
+    color: #343a40;
+}
+
+/* Buttons */
+.btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+.btn-custom {
+    background-color: #28a745;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 10px 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Button shadow */
+    transition: background-color 0.3s, transform 0.2s ease;
+}
+
+.btn-custom:hover {
+    background-color: #218838;
+    transform: translateY(-2px); /* Button lift effect */
+}
+
+
+   .card {
+    --bs-card-spacer-y: 1rem;
+    --bs-card-spacer-x: 1rem;
+    --bs-card-title-spacer-y: 0.5rem;
+    --bs-card-title-color: ;
+    --bs-card-subtitle-color: ;
+    --bs-card-border-width: var(--bs-border-width);
+    --bs-card-border-color: var(--bs-border-color-translucent);
+    --bs-card-border-radius: var(--bs-border-radius);
+    --bs-card-box-shadow: ;
+    --bs-card-inner-border-radius: calc(var(--bs-border-radius) -(var(--bs-border-width)));
+    --bs-card-cap-padding-y: 0.5rem;
+    --bs-card-cap-padding-x: 1rem;
+    --bs-card-cap-bg: rgba(var(--bs-body-color-rgb), 0.03);
+    --bs-card-cap-color: ;
+    --bs-card-height: ;
+    --bs-card-color: ;
+    --bs-card-bg: var(--bs-body-bg);
+    --bs-card-img-overlay-padding: 1rem;
+    --bs-card-group-margin: 0.75rem;
+    position: unset;
+    display: flex
+;
+    flex-direction: column;
+    min-width: 0;
+    height: var(--bs-card-height);
+    word-wrap: break-word;
+    background-color: var(--bs-card-bg);
+    background-clip: border-box;
+    border: var(--bs-card-border-width) solid var(--bs-card-border-color);
+    border-radius: var(--bs-card-border-radius);
+}
+
+/* Updated Card Header */
+.card-header {
+    background-color: #007bff !important; /* Background color */
+    color: white !important; /* Text color */
+    font-weight: bold !important; /* Bold text */
+    padding: 10px !important; /* Reduced padding for a smaller appearance */
+    border-bottom: 2px solid #007bff !important; /* Bottom border */
+    border-radius: 5px 5px 0 0 !important; /* Rounded corners */
+    text-align: left !important; /* Left aligned text */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important; /* Subtle shadow */
+    font-size: 0.9rem !important; /* Smaller font size */
+}
+
+/* Hover effect for card header */
+.card-header:hover {
+    background-color: #0056b3 !important; /* Darker shade on hover */
+    cursor: pointer !important; /* Change cursor to pointer for indication */
+}
+
+/* Table Styles */
+.table-hover tbody tr:hover {
+    background-color: #e9f7ff;
+}
+
+th {
+    background-color: #007bff;
+    color: rgb(10, 10, 10);
+}
+
+
+
+
+.table {
+    margin-top: 20px;
+    border-radius: 5px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05); /* Table shadow */
+    width: 100%;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    color: black;
+}
+
+/* Form Controls */
+
+
+
+
+.form-control {
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 0.5rem;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    border-color: #007bff;
+}
+
+.instructions ul {
+    padding-left: 20px;
+}
+
+.instructions ul li {
+    margin-bottom: 8px;
+}
+
+.instructions ul li:before {
+    content: "✔";
+    margin-right: 10px;
+    color: #007bff;
+}
+
+/* Breadcrumb Styles */
+.breadcrumb {
+    background-color: #e9ecef;
+    padding: 10px 15px;
+    border-radius: 0.375rem;
+    margin-bottom: 30px;
+}
+
+.breadcrumb-item a {
+    color: #007bff;
+}
+
+.breadcrumb-item.active {
+    color: #6c757d;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: ">";
+    padding: 0 5px;
+    color: #6c757d;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .form-group {
+        margin-bottom: 1rem;
+    }
+
+    .btn-success {
+        width: 100%;
+        padding: 12px; /* Touch-friendly padding */
+    }
+
+    .table {
+        font-size: 0.9rem; /* Smaller font size for tables */
+    }
+
+    .instructions ul {
+        padding-left: 15px; /* Adjust padding for smaller screens */
+    }
+
+    .profile-icon {
+        width: 35px; /* Smaller profile icon */
+        height: 35px;
+    }
+
+    .card-header {
+        font-size: 0.8rem; /* Adjust card header size */
+    }
+
+    .btn-custom {
+        width: 100%; /* Full-width button */
+        padding: 10px; /* Touch-friendly padding */
+    }
+}
+
+/* Pagination Styles */
+.pagination {
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.page-link {
+    color: #007bff;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Rounded shadowed pagination */
+}
+
+.page-link:hover {
+    color: #0056b3;
+    background-color: #f1f3f5;
+    transition: 0.3s ease-in-out;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+/* Manage Employee */
+.card-header {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Add Employee */
+.help-block {
+    color: #6c757d; /* Bootstrap muted color */
+}
+
+/* Skills Category */
+.table-container {
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px 3px rgba(0, 0, 0, 0.1);
+}
+
+.link {
+    text-decoration: none;
+}
+
+/* Skills */
+.table-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); /* Stronger shadow effect */
+    padding: 25px;
+    margin-top: 40px;
+    max-width: 90%; /* Make table container wider */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.table-container:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2); /* Elevates shadow on hover */
+}
+
+.table-header {
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1); /* Subtle text shadow */
+}
+
+/* Distinct styles for different input types */
+.form-control.text-input {
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+}
+
+.form-control.text-input:focus {
+    background-color: #ffffff;
+}
+
+.form-control.select-input {
+    background-color: #e7f3fe;
+    border: 1px solid #a0d3ff;
+}
+
+.form-control.select-input:focus {
+    background-color: #ffffff;
+}
+
+/* Additional styles for different input elements */
+.form-control-file {
+    padding: 0.5rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.5rem;
+    background-color: #e9ecef;
+}
+
+.form-control-file:focus {
+    background-color: #ffffff;
+    border-color: #007bff;
+}
+
+.input-group.date .form-control {
+    border-left: none;
+}
+
+.input-group.date .input-group-text {
+    border: 1px solid #ced4da;
+    border-left: none;
+}
+
+/* Additional styles for skills */
+.table th,
+.table td {
+    vertical-align: middle;
+    color: black;
+}
+
+#input {
+    height: 30px;
+}
+
+/* Manage Role */
+.navbar {
+    background-color: #007bff;
+}
+
+.navbar .nav-link {
+    color: white;
+}
+
+.actions a {
+    color: #007bff;
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+.actions a:hover {
+    text-decoration: underline;
+}
+
+/* Specific Styles for Manage Role */
+.card-header {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Additional Styles */
+.breadcrumb-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+/* Edit Mode */
+.edit-mode {
+    display: none;
+}
+
+.editable-input {
+    width: 100%;
+    max-width: 500px;
+}
+
+.btn-group {
+    margin-left: 10px;
+}
+
+.btn-sm {
+    padding: 5px 10px;
+}
+
+/* Adjusting table for larger and centered */
+#table {
+    margin-top: 50px;
+}
+
+/* Pagination Styles */
+.pagination {
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.page-link {
+    color: #007bff;
+}
+
+.page-item.active .page-link {
+    background-color: #007bff;
+    color: #fff;
+}
+
+/* Small devices */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .btn-success {
+        width: 100%;
+        padding: 12px; /* Touch-friendly padding */
+    }
+
+    .table {
+        font-size: 0.9rem; /* Smaller font size for tables */
+    }
+}
+
+/* Medium devices */
+@media (min-width: 768px) and (max-width: 992px) {
+    .btn-success {
+        padding: 8px 16px;
+    }
+}
+
+/* Large devices */
+@media (min-width: 992px) {
+    .card {
+        margin: 100px;
+    }
+}
+
+
+
+
+
+
